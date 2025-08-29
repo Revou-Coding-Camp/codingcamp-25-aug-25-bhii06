@@ -1,15 +1,75 @@
+html {
+  scroll-behavior: smooth;
+}
+
 .logo {
-    height: 50px;
-    width: 50px;
-    background-color: rgb(190, 189, 195);
-    background-image: url(image/logo.png);
-    background-size: cover;
-    background-position: center;
-    border-radius: 25%;
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
 }
 
 .main-header {
     display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     justify-content: space-between;
     align-items: center;
+    background-color: #2b2b2c;
+    color: rgb(252, 247, 247);
+    padding: 16px
 }
+
+.form-label {
+    text-align: left;
+    display: block;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    max-width: 400px;
+    background-color: rgb(51, 50, 50);
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(196, 195, 195, 0.1); /* opsional: efek mengambang */
+    z-index: 1;
+    position: relative;
+    margin:auto;
+}
+
+.contact-container {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    padding-left: 16px;
+    padding-right: 16px;
+
+}
+
+.results-container {
+    max-width: 400px;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #aaa;
+    background-color:  rgb(51, 50, 50) ;
+    min-height: 200px;
+    margin-right: auto;
+    margin-left: auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+
+.bg-img{
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 1;
+  color: white;
+}
+
+
+
+
+
+

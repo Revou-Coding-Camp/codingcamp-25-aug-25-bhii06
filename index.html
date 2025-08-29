@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>My Website</title>
+    <title>Abhinaya Website</title>
     
     <!-- css external -->
     <link rel="stylesheet" href="css/style.css">
@@ -17,15 +18,19 @@
    
     <!-- header content -->
     <header class="main-header py-[8px] px-[4px]">
-        <!-- icon -->
-         <div class="logo"></div>
+        <!-- icon logo -->
+         <div class="logo">
+            <img src="image/logo.png" alt="Logo" style="border-radius: 50%;">
+         </div>
 
 
         <!-- navbar -->
          <nav class="flex">
-            <a href="home" class="border p-[4px]">Home</a>
-            <a href="about" class="border p-[4px]">About Us</a>
-            <a href="contact" class="border p-[4px]">Contact Us</a>
+            
+            <a href="#home" class="border p-[4px] rounded-lg hover:scale-110 transition-transform duration-200">Home</a>
+            <a href="#about" class="border p-[4px] rounded-lg hover:scale-110 transition-transform duration-200">About Me</a>
+            <a href="#contact" class="border p-[4px] rounded-lg hover:scale-110 transition-transform duration-200">Contact Us</a>
+
          </nav>
     </header>
     <hr/>
@@ -33,15 +38,116 @@
     <!-- main content -->
     <main>
         <!-- home page -->
-         <section id="home" class="min-h-[500px]"></section>
+         <section id="home" class="bg-img min-h-[500px] px-[16px] py-[64px]" 
+         style="background-image: url(image/bg-home.jpg);">
+            
+            <header>
+                <h2 class="text-center text-[24px] font-bold mb-[100px]">
+                    Welcome <span id="username"></span> to My Website
+                </h2>
+            </header>
+            <p class="text-center text-[18px]">
+                This is my very first website! With a professional dedication, <br> 
+                I am committed to delivering high-quality services to every client. Your satisfaction is our top priority.
+            </p>
+         </section>
 
         <hr/>
-        <!-- About Us -->
-         <section id="about"class="min-h-[500px]"></section>
+        
+         <!-- About Me-->
+         <section id="about"class="bg-img min-h-[500px] px-[16px] py-[64px]" 
+         style="background-image: url(image/bg-aboutme.jpg);">
 
-        <hr/>
-        <!-- Contact Us -->
-         <section id="contact" class="min-h-[500px]"></section>
+         <div class="flex flex-col md:flex-row items-center gap-[32px]">              
+    
+        <!-- Foto  -->
+        <div class="w-full md:w-1/3">
+            <img src="image/profil.jpeg" alt="Foto Saya" class=" rounded-lg shadow-lg w-full max-w-[250px] mx-auto">
+        </div>
+
+        <!-- about me -->
+        <div class="w-full md:w-2/3 text-white">
+            <h2 class="text-[28px] font-bold mb-[16px]">About Me</h2>
+                <p class="text-[18px] leading-relaxed">
+                Hi! I’m Abhinaya Aghni Fadhila, a dedicated junior software engineer with a strong passion for learning and growth in the tech field.
+                I have hands-on experience in programming with CSS, Java, and HTML, and I am also skilled in data analysis, including processing, interpreting, and visualizing data.
+                
+                <br/>
+                
+                For me, being a software engineer is not only about writing code, but also about creating meaningful, efficient, and reliable solutions.
+                With high dedication and curiosity, I strive to keep improving my skills and contribute to impactful projects.
+                 </p>
+        </div>
+
+        </div>
+
+        
+         </section>
+
+         <hr/>
+        
+         <!-- contact Us -->
+         <section id="contact" class="bg-img min-h-[500px] px-[16px] py-[64px]" 
+         style="background-image: url(image/bg-contact.jpg);">
+
+    <header>
+        <h2 class="text-center text-[24px] font-bold my-[16px]">
+            Contact Us
+        </h2>
+    </header>
+    
+    <!-- form pengisian contact us  -->
+    <div class="contact-container" style="display: flex; gap: 32px;">
+        <form class="form-label" id="contactForm">
+            <!-- ...form fields... -->
+            
+            <!-- masukin nama -->
+            <label for="name-input" class="block my-[8px]">Name:</label>
+            <input type="text" id="name-input" class="text-black bg-white border p-[4px] w-full" required>
+
+            <!-- masukin email -->
+            <label for="email" class="block my-[8px]">Email:</label>
+            <input type="email" id="email" class="text-black bg-white border p-[4px] w-full" required>
+
+            <!-- masukin gender -->
+            <label for="gender" class="block my-[8px]">Gender:</label>
+            <select id="gender" class="text-black bg-white border p-[4px] w-full" required>
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+
+            <!-- masukin message -->
+            <label for="message" class="block my-[8px]">Message:</label>
+            <textarea id="message" class="text-black bg-white border p-[4px] w-full" rows="4" required></textarea>
+            
+            <!-- tombol submit -->
+            <button type="submit" onclick="validateform();" 
+            class="bg-blue-500 text-white py-[8px] px-[16px] mt-[8px] 
+            rounded-full inline-block hover:scale-110 transition-transform duration-200">Send Message</button>
+        </form>
+        
+        <!-- result -->
+        <div id="result" class="results-container" 
+            style="flex: 1; border: 1px solid #0b0b0b; padding: 16px; min-height: 200px;">
+        </div>
+        </div>
+
+        <!-- link instagram -->
+        <div class="mt-[24px] text-center">
+            <a href="https://www.instagram.com/aghnifadhilaa" 
+                title="Follow me on Instagram">
+                <img src="image/instagram-logo.webp" 
+                alt="Instagram"
+                target="_blank"
+                class="w-[60px] h-[60px] rounded-full inline-block hover:scale-110 transition-transform duration-200">
+            </a>
+            <p class="text-sm text-gray mt-[8px]">Follow me on Instagram</p>
+
+        </div>
+    </div>
+</section>
     </main>
 
     <hr/>
