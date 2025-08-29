@@ -1,0 +1,15 @@
+.logo {
+    height: 50px;
+    width: 50px;
+    background-color: rgb(190, 189, 195);
+    background-image: url(image/logo.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 25%;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
